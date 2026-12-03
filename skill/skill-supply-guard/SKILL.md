@@ -1,6 +1,6 @@
 ---
 name: skill-supply-guard
-description: "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence."
+description: "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence. Use when installing a third-party skill or reviewing a downloaded skill folder."
 ---
 
 # Skill Supply Guard
