@@ -1,0 +1,11 @@
+[package]
+name = "skill-supply-guard"
+version = "1.0.0"
+edition = "2021"
+description = "Static audit of third-party agent skills before install"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
