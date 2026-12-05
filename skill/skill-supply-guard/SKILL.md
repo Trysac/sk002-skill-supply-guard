@@ -1,6 +1,8 @@
 ---
 name: skill-supply-guard
 description: "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence. Use when installing a third-party skill or reviewing a downloaded skill folder."
+metadata:
+  version: "1.0.0"
 ---
 
 # Skill Supply Guard
@@ -12,6 +14,14 @@ Check a skill you did not write before it goes into your skills folder.
 - "Is this skill safe to install?"
 - "Audit this skill folder I downloaded."
 - Before copying any third-party skill into `~/.claude/skills` or `.claude/skills`.
+
+## When NOT to use
+
+- Skills and instruction files you wrote yourself: use agent-instructions-injection-review, which targets dangerous wording in your own AGENTS.md, CLAUDE.md and skills.
+- Compiled binaries, npm or PyPI packages and container images: the scan reads text files only; use a dependency or malware scanner for those.
+- A skill that is already installed and has run: treat it as an incident, revoke the credentials it could reach, then audit.
+- MCP servers or `.mcp.json` entries bundled with a skill: review them with mcp-security-review.
+- Proving that a skill is safe: a clean scan only means rules R01 to R06 did not fire.
 
 ## Flow
 
