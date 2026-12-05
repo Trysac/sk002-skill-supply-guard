@@ -5,6 +5,10 @@ edition = "2021"
 description = "Static audit of third-party agent skills before install"
 license = "MIT"
 
+[features]
+# CI-only conformance tier: tests behind `#![cfg(feature = "conformance")]` run only when FABRICA_CI=1.
+conformance = []
+
 [dependencies]
 
 [profile.release]
