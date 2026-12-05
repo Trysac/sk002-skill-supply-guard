@@ -1,0 +1,17 @@
+# skill-supply-guard
+
+> Audit a third-party SKILL.md folder before you install it. Looks for prompt injection, hidden text, environment and credential reads, network use next to local files, obfuscation and dangerous scripts. Returns an install, review or reject verdict with file and line evidence. Deterministic, offline, no dependencies (Rust, std only). Rust crate `skill-supply-guard` (binary `skill-supply-guard`), MIT licensed, edition 2021, standard library only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): modules and their roles
+- [Usage](docs/usage.md): commands, flags and exit codes
+- [Rules](docs/rules.md): rule catalogue
+
+## Optional
+
+- [Testing](docs/TESTING.md): how the tests are organised
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history
