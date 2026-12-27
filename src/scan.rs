@@ -661,7 +661,6 @@ pub fn scan_file(rel: &str, bytes: &[u8], o: &Opts) -> Vec<Finding> {
             );
         }
     }
-    drop(add);
     comments(text, rel, &mut out);
     if rel == "SKILL.md" {
         r08(&lines, rel, &mut out);
